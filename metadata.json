@@ -1,0 +1,5 @@
+{
+  "name": "Retirement Savings Calculator",
+  "description": "A visually appealing and interactive retirement calculator to project savings growth over time. Users can adjust their current age, savings, contributions, and retirement age to see an estimated final pot and any potential shortfall against their target.",
+  "requestFramePermissions": []
+}
